@@ -32,7 +32,7 @@ enjoy :)
 
 ### Demos:
 
-* [TouchBar Demo App](https://github.com/bikkelbroeders/TouchBarDemoApp) ⭐ 1,645 | 🐛 29 | 🌐 Objective-C | 📅 2021-03-09 - Demo how the touchbar works on your iPad!
+* [TouchBar Demo App](https://github.com/bikkelbroeders/TouchBarDemoApp) ⭐ 1,644 | 🐛 29 | 🌐 Objective-C | 📅 2021-03-09 - Demo how the touchbar works on your iPad!
 * [TouchBar Cheatsheet](https://github.com/loretoparisi/touchbar) ⭐ 372 | 🐛 1 | 📅 2017-01-04 - Apple MacBook Pro TouchBar (NSTouchBar) Cheatsheet and Swift examples!
 
 ### Utility:
@@ -76,4 +76,4 @@ Want to add anything? Open an issue! (or even better, a PR! :smile:)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
